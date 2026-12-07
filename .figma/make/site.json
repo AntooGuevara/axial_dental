@@ -1,0 +1,10 @@
+{
+  "description": "Responsive, minimalistic dental clinic landing page with real-time editable content, interactive pricing, and appointment scheduling optimized for tablet use.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
